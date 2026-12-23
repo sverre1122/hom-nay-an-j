@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hỗ trợ — Hôm nay ăn j</title>
-<meta name="description" content="Trang hỗ trợ cho ứng dụng Hôm nay ăn j — chọn món ăn bằng vòng quay, mở case, blind box, bốc thăm.">
+<meta name="description" content="Trang hỗ trợ cho ứng dụng Hôm nay ăn j — chốt món ăn công bằng cho cả nhóm, nhật ký bữa ăn và ngân sách tuần.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,7 +14,7 @@
 <img src="icon.png" alt="">
 <div>
 <h1>Hôm nay ăn j</h1>
-<p class="sub">Vòng quay chọn món · thực đơn theo giá</p>
+<p class="sub">Chốt món công bằng cho cả nhóm</p>
 </div>
 </header>
 
@@ -31,26 +31,36 @@ mở một issue mô tả vấn đề, mình đọc hết và thường trả l�
 
 <h2>Câu hỏi thường gặp</h2>
 
-<h3>App có những kiểu chọn món nào?</h3>
+<h3>Chốt món cho cả nhóm như thế nào?</h3>
 <ul>
-<li><strong>Vòng quay</strong> — tối đa 12 món trên vòng, bấm QUAY để ra 1 món.</li>
-<li><strong>Mở case</strong> — dải món chạy ngang rồi dừng ở món trúng.</li>
-<li><strong>Blind box</strong> — chạm vào hộp bí ẩn để bóc ra 1 món.</li>
-<li><strong>Bốc thăm</strong> — tối đa 12 lá thăm, chọn 1 lá để lật.</li>
+<li>Ở tab <strong>Cả nhóm</strong>, thêm từng người: không ăn gì, có ăn chay không, ngân sách tối đa.</li>
+<li>Bật công tắc cho những người có mặt, rồi bấm <strong>Bắt đầu vote</strong>.</li>
+<li>Chuyền máy lần lượt. Mỗi người chấm từng món: <strong>Thôi</strong>, <strong>Được</strong> hoặc <strong>Thèm</strong>.</li>
+<li>App chốt món và ghi rõ lý do. Bấm <strong>Chốt, ghi vào nhật ký</strong> để lưu bữa ăn.</li>
 </ul>
 
-<h3>Chọn những món sẽ xuất hiện trong mỗi kiểu chơi?</h3>
-<p>Bấm nút <strong>“N món đã chọn”</strong> trên màn chơi. Màn Chọn món có thanh
-tìm kiếm — gõ không dấu vẫn ra (ví dụ “pho” ra “Phở”). Mỗi kiểu chơi giữ danh
-sách món riêng.</p>
+<h3>App chọn món thắng theo cách nào?</h3>
+<p>Món nào có người không ăn được hoặc vượt ngân sách của ai đó thì bị loại trước khi vote.
+Sau khi vote, món ít người từ chối nhất đứng trước, rồi tới món được thèm nhiều nhất.
+Nếu các món bằng điểm, một vòng quay sẽ phá hoà.</p>
 
-<h3>Mức giá Rẻ / Trung bình / Cao cấp / Luxury có ảnh hưởng tỉ lệ ra món không?</h3>
-<p>Không. Mức giá chỉ để bạn lọc theo ngân sách trong Thực đơn. Mọi món đã chọn
-đều có cơ hội ra như nhau.</p>
+<h3>“Đã nhường” nghĩa là gì?</h3>
+<p>Khi bạn thèm một món khác mà nhóm chốt món còn lại, app ghi là bạn đã nhường.
+Lần vote sau, phiếu của bạn nặng hơn một chút. Được ăn món mình thèm thì số lần nhường về 0.
+Bạn có thể xoá số lần nhường khi chạm vào tên người đó.</p>
+
+<h3>Vì sao một món không xuất hiện khi vote?</h3>
+<p>Bấm <strong>Xem món bị loại</strong> để thấy lý do. Món tự thêm mà chưa khai thành phần sẽ không
+được đưa ra vote nếu trong nhóm có người kiêng món. Thành phần chỉ để tham khảo: nếu dị ứng nặng,
+hãy hỏi lại quán.</p>
+
+<h3>Ngân sách tuần hoạt động ra sao?</h3>
+<p>Ở tab <strong>Nhật ký</strong>, đặt ngân sách tuần và thêm giá cho từng bữa. Tuần tính từ thứ Hai.
+Gợi ý ở tab <strong>Một mình</strong> chỉ gồm món còn vừa số tiền còn lại.</p>
 
 <h3>Thêm, sửa hoặc xoá món?</h3>
 <p>Vào tab <strong>Thực đơn</strong>, bấm <strong>Thêm món</strong> hoặc chạm vào
-một món để sửa tên, giá, mức giá, ảnh và trạng thái yêu thích. Trong màn sửa có
+một món để sửa tên, giá, mức giá, kiểu món, thành phần, ảnh và trạng thái yêu thích. Trong màn sửa có
 nút <strong>Xoá món</strong>.</p>
 
 <h3>Đổi thứ tự món?</h3>
@@ -63,20 +73,21 @@ Bạn sửa lại thoải mái cho đúng quán quen của mình.</p>
 
 <h3>Dữ liệu của tôi nằm ở đâu?</h3>
 <p>Chỉ nằm trên máy bạn. App không có tài khoản, không đồng bộ, không gửi dữ liệu
-đi đâu. Gỡ app là mất toàn bộ thực đơn và ảnh đã thêm.</p>
+đi đâu. Gỡ app là mất toàn bộ nhóm, nhật ký, thực đơn và ảnh đã thêm.</p>
 
 <p class="lang">English</p>
 <h2>Support</h2>
-<p>Hôm nay ăn j (“What should I eat today?”) helps you pick a meal with four
-mini games: a spinning wheel, a case opening, a blind box and a raffle.</p>
+<p>Hôm nay ăn j (“What should we eat today?”) helps a group agree on a meal fairly.</p>
 <ul>
-<li>Each game has its own dish list; tap <strong>“N món đã chọn”</strong> to pick
-dishes, with diacritic-insensitive search.</li>
-<li>Price tiers (Cheap, Mid, High-end, Luxury) are only a budget filter — every
-selected dish has the same chance.</li>
-<li>Add, edit, reorder and delete dishes in the <strong>Thực đơn</strong> (Menu) tab,
-including a photo and a favorite mark.</li>
+<li><strong>Cả nhóm (Group):</strong> add each person with the ingredients they avoid, a vegetarian switch and a budget.
+Dishes someone cannot eat are removed, with the reason shown. Pass the phone so everyone votes privately: No, OK or Craving.</li>
+<li><strong>How the winner is chosen:</strong> fewest refusals first, then the most cravings. A wheel breaks exact ties only.</li>
+<li><strong>Fairness:</strong> someone who craved another dish but gave way gets a slightly heavier vote next time.</li>
+<li><strong>Một mình (Solo):</strong> one suggestion with reasons, based on your diary and what is left of your weekly budget.</li>
+<li><strong>Nhật ký (Diary):</strong> past meals, their cost, and a weekly budget starting on Monday.</li>
+<li><strong>Thực đơn (Menu):</strong> add, edit, reorder and delete dishes, with ingredients and a photo.</li>
 <li>All data stays on your device. No account, no sync. Deleting the app deletes everything.</li>
+<li>Ingredients are for guidance only. With a serious allergy, please check with the restaurant.</li>
 </ul>
 <p>Questions or feedback: <a href="https://github.com/sverre1122/hom-nay-an-j/issues">open an issue on GitHub</a>.</p>
 
